@@ -6,6 +6,7 @@
 
 [![Build](https://github.com/Fi3w0/fiw-admin-utilitys/actions/workflows/build.yml/badge.svg)](https://github.com/Fi3w0/fiw-admin-utilitys/actions/workflows/build.yml)
 [![Modrinth](https://img.shields.io/modrinth/dt/fiw-admin-utilitys?logo=modrinth&label=Modrinth)](https://modrinth.com/mod/fiw-admin-utilitys)
+[![CurseForge](https://img.shields.io/badge/CurseForge-download-F16436?logo=curseforge)](https://www.curseforge.com/minecraft/mc-mods/fiw-admin-utilities)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1%20%7C%201.21.1%20%7C%201.21.8%20%7C%201.21.11%20%7C%2026.1.2%20%7C%2026.3-62b47a)](#supported-versions)
 [![Loaders](https://img.shields.io/badge/Loaders-Fabric%20%7C%20NeoForge%20%7C%20Forge-8a63d2)](#supported-versions)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)](LICENSE)
@@ -32,7 +33,7 @@ Fiw Admin Tools gives server owners a focused `/fiw` command suite without requi
 
 ## Quick setup
 
-1. Download the jar matching your exact Minecraft version and loader from [Modrinth](https://modrinth.com/mod/fiw-admin-utilitys/versions).
+1. Download the jar matching your exact Minecraft version and loader from [Modrinth](https://modrinth.com/mod/fiw-admin-utilitys/versions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-admin-utilities/files).
 2. Put it in the server's `mods/` directory.
 3. For Fabric, also install [Fabric API](https://modrinth.com/mod/fabric-api) and [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin). Forge and NeoForge builds have no extra required mod dependencies.
 4. Start the server once. Defaults are generated in `config/fiw-admin/`.

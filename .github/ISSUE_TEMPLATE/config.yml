@@ -3,6 +3,9 @@ contact_links:
   - name: Modrinth downloads
     url: https://modrinth.com/mod/fiw-admin-utilitys
     about: Download the latest jar for your loader and Minecraft version.
+  - name: CurseForge downloads
+    url: https://www.curseforge.com/minecraft/mc-mods/fiw-admin-utilities
+    about: Download the latest jar for your loader and Minecraft version.
   - name: Usage and configuration
     url: https://github.com/Fi3w0/fiw-admin-utilitys#configuration
     about: Check commands, permissions, config files, and setup before filing a question.
